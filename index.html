@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GamesShop - A maior loja de jogos do Brasil</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="src/css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>GamesShop</h1>
+        <nav>
+            <ul>
+                <li>
+                    <a href="#about">Sobre a loja</a>
+                </li>
+                <li>
+                    <a href="#contact">Contato</a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="container">
+            <div class="input-group">
+                <div class="input-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+
+                <input id="search" type="text" class="input-field" placeholder="Pesquisar">
+            </div>
+        </div>
+
+        <div class="user">
+            <i class="fa-solid fa-user"></i>
+        </div>
+    </header>
+    
+    <section id="about">
+        <div class="container">
+            <img class="store-front" src="./images/loja.jpg" alt="Fachada da loja GamesShop">
+
+            <div>
+                <h2>Sobre a loja</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+
+                <ul class="brands-list">
+                    <li> <img src="./images/nintendo.png" alt="Nintendo"> </li>
+                    <li> <img src="./images/playstation.png" alt="Playstation"> </li>
+                    <li> <img src="./images/xbox.png" alt="Xbox"> </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    
+    <section id="contact">
+        <div class="container">
+            <h2>Contato</h2>
+            <div class="contacts-methods">
+                <div>
+                    <h3>Fale conosco</h3>
+                    <form>
+                        <input type="text" placeholder="Seu nome" required>
+                        <input type="email" placeholder="Seu email" required>
+                        <input type="tel" placeholder="Seu telefone (opcional)">
+                        <textarea placeholder="Sua mensagem" required></textarea>
+                        <button type="submit">Enviar</button>
+                    </form>
+                </div>
+
+                <div>
+                    <h3>Nos acompanhe</h3>
+                    <ul class="social-links">
+                        <li>
+                            <a href="a" title="Siga-nos no Instagram"></a>
+                                <img src="./images/instagram.png" alt="Logo do Instagram">
+                        </li>
+                        <li>
+                            <a href="a" title="Siga-nos no Facebook"></a>
+                                <img src="./images/facebook.png" alt="Logo do Facebook">
+                        </li>
+                        <li>
+                            <a href="a" title="Visite nosso canal no Youtube"></a>
+                                <img src="./images/youtube.png" alt="Logo do Youtube">
+                        </li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3>Venha até nós</h3>
+                    <p>Rua EBAC, nº 123, Vila Python, São Paulo - SP</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>
+                &copy; GamesShop - Todos os direitos reservados - 2026
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
